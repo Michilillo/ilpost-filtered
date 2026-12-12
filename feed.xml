@@ -7,10 +7,19 @@
     <language>it-IT</language>
     <ns0:link href="https://michilillo.github.io/ilpost-filtered/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>OpenAI ha rilasciato un nuovo modello di intelligenza artificiale per ChatGPT, GPT-6.3 Astra</title>
+      <link>https://www.ilpost.it/2026/12/12/openai-nuovo-modello-gpt-6-3astra/</link>
+      <pubDate>Sat, 12 Dec 2026 08:46:06 +0000</pubDate>
+      <description>&lt;div&gt;&lt;img src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/12/680x453/1797059685-AP26295694354268.jpg" style="width:100%" class="webfeedsFeaturedVisual"&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://www.ilpost.it/2026/12/12/openai-nuovo-modello-gpt-6-3astra/</guid>
+      <category>Bits</category>
+      <category>Tecnologia</category>
+    </item>
+    <item>
       <title>C’è stata una grossa esplosione vicino a Belgrado</title>
       <link>https://www.ilpost.it/2026/12/12/esplosione-fabbrica-munizioni-belgrado-serbia/</link>
       <pubDate>Sat, 12 Dec 2026 08:37:49 +0000</pubDate>
-      <description>&lt;div&gt;&lt;img src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/12/680x453/1797064302-2026-12-12T071452Z_1787275013_RC276PAC22H3_RTRMADP_3_SERBIA-BLAST.jpg" style="width:100%" class="webfeedsFeaturedVisual"&gt;&lt;/div&gt;È avvenuta in una fabbrica di munizioni, ci sono almeno 600 feriti e un morto</description>
+      <description>&lt;div&gt;&lt;img src="https://www.ilpost.it/wp-content/uploads/2026/12/12/680x453/1797064302-2026-12-12T071452Z_1787275013_RC276PAC22H3_RTRMADP_3_SERBIA-BLAST.jpg" style="width:100%" class="webfeedsFeaturedVisual"&gt;&lt;/div&gt;È avvenuta in una fabbrica di munizioni, ci sono almeno 600 feriti e un morto</description>
       <guid isPermaLink="false">https://www.ilpost.it/2026/12/12/esplosione-fabbrica-munizioni-belgrado-serbia/</guid>
       <category>Mondo</category>
     </item>
@@ -526,15 +535,6 @@
       <guid isPermaLink="false">https://www.ilpost.it/2026/12/10/vendita-cinema-america-accordo/</guid>
       <category>Cultura</category>
       <category>Italia</category>
-    </item>
-    <item>
-      <title>Il Regno Unito ha sospeso i visti ai cittadini eritrei, accusando l’Eritrea di non collaborare ai rimpatri dei migranti irregolari</title>
-      <link>https://www.ilpost.it/2026/12/10/eritrea-visti-regno-unito-migranti/</link>
-      <pubDate>Thu, 10 Dec 2026 13:53:45 +0000</pubDate>
-      <description>&lt;div&gt;&lt;img src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/10/680x453/1796909348-AP24279609895773.jpg" style="width:100%" class="webfeedsFeaturedVisual"&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">https://www.ilpost.it/2026/12/10/eritrea-visti-regno-unito-migranti/</guid>
-      <category>Bits</category>
-      <category>Mondo</category>
     </item>
   </channel>
 </rss>
