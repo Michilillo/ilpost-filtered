@@ -7,6 +7,14 @@
     <language>it-IT</language>
     <ns0:link href="https://michilillo.github.io/ilpost-filtered/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Come fa un guscio d’uovo a essere così resistente e così fragile</title>
+      <link>https://www.ilpost.it/2026/12/15/uova-guscio-studio-fragile-resistente/</link>
+      <pubDate>Tue, 15 Dec 2026 13:20:07 +0000</pubDate>
+      <description>&lt;div&gt;&lt;img src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/11/680x413/1796987603-AP110314057958.jpg" style="width:100%" class="webfeedsFeaturedVisual"&gt;&lt;/div&gt;Uno studio uscito su Nature ha spiegato la biomeccanica dietro quello che sembra «un design controintuitivo»</description>
+      <guid isPermaLink="false">https://www.ilpost.it/2026/12/15/uova-guscio-studio-fragile-resistente/</guid>
+      <category>Scienza</category>
+    </item>
+    <item>
       <title>Il governo ha fatto un altro pasticcio con l’energia idroelettrica</title>
       <link>https://www.ilpost.it/2026/12/15/governo-energia-idroelettrica-regioni/</link>
       <pubDate>Tue, 15 Dec 2026 13:17:20 +0000</pubDate>
@@ -547,14 +555,6 @@
       <description>&lt;div&gt;&lt;img src="https://www.ilpost.it/wp-content/uploads/2026/12/13/680x453/1797156417-937461980_1482219590665937_7850164937352404084_n.jpg" style="width:100%" class="webfeedsFeaturedVisual"&gt;&lt;/div&gt;Unirà l'isola di Lipari con la città di Patti, in Sicilia, e ridurrà i tempi per trasportare farmaci e sacche di sangue</description>
       <guid isPermaLink="false">https://www.ilpost.it/2026/12/13/trasporto-sangue-farmaci-droni-italia/</guid>
       <category>Italia</category>
-    </item>
-    <item>
-      <title>Le aziende delle AI continuano a non dire quanta acqua consumano</title>
-      <link>https://www.ilpost.it/2026/12/13/consumo-acqua-data-center-ai/</link>
-      <pubDate>Sun, 13 Dec 2026 09:15:23 +0000</pubDate>
-      <description>&lt;div&gt;&lt;img src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/11/680x434/1796980374-GettyImages-2236587528.jpg" style="width:100%" class="webfeedsFeaturedVisual"&gt;&lt;/div&gt;Raffreddare i data center ne richiede grandi quantità, ma capire quanta ne consumi l’intelligenza artificiale resta molto difficile</description>
-      <guid isPermaLink="false">https://www.ilpost.it/2026/12/13/consumo-acqua-data-center-ai/</guid>
-      <category>Tecnologia</category>
     </item>
   </channel>
 </rss>
