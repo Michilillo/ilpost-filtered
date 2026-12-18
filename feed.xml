@@ -7,6 +7,14 @@
     <language>it-IT</language>
     <ns0:link href="https://michilillo.github.io/ilpost-filtered/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Celebripost</title>
+      <link>https://www.ilpost.it/2026/12/18/celebripost-647/</link>
+      <pubDate>Fri, 18 Dec 2026 13:50:00 +0000</pubDate>
+      <description>&lt;div&gt;&lt;img src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/18/680x453/1797582548-GettyImages-2310201056.jpg" style="width:100%" class="webfeedsFeaturedVisual"&gt;&lt;/div&gt;Con il cast di "Harry Potter", "Avengers: Doomsday" e "Emily in Paris"</description>
+      <guid isPermaLink="false">https://www.ilpost.it/2026/12/18/celebripost-647/</guid>
+      <category>Cultura</category>
+    </item>
+    <item>
       <title>Dominik Paris è uno con pochi fronzoli</title>
       <link>https://www.ilpost.it/2026/12/18/dominik-paris-sci-alpino-val-gardena-carriera-vittorie/</link>
       <pubDate>Fri, 18 Dec 2026 13:41:18 +0000</pubDate>
@@ -94,7 +102,7 @@
       <title>Il grave naufragio a Lampedusa</title>
       <link>https://www.ilpost.it/2026/12/18/lampedusa-naufragio-migranti-mori/</link>
       <pubDate>Fri, 18 Dec 2026 10:22:30 +0000</pubDate>
-      <description>&lt;div&gt;&lt;img src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/18/680x421/1797591379-ilpost_20261218115420686_4853601e94f87046f02e3334fd866de2.jpg" style="width:100%" class="webfeedsFeaturedVisual"&gt;&lt;/div&gt;Un gommone con decine di persone migranti si è schiantato sugli scogli dell’isola: ci sono almeno 15 morti, tra cui sette bambini</description>
+      <description>&lt;div&gt;&lt;img src="https://www.ilpost.it/wp-content/uploads/2026/12/18/680x421/1797591379-ilpost_20261218115420686_4853601e94f87046f02e3334fd866de2.jpg" style="width:100%" class="webfeedsFeaturedVisual"&gt;&lt;/div&gt;Un gommone con decine di persone migranti si è schiantato sugli scogli dell’isola: ci sono almeno 15 morti, tra cui sette bambini</description>
       <guid isPermaLink="false">https://www.ilpost.it/2026/12/18/lampedusa-naufragio-migranti-mori/</guid>
       <category>Italia</category>
     </item>
@@ -506,15 +514,6 @@
       <guid isPermaLink="false">https://www.ilpost.it/2026/12/17/pablo-hernandez-de-cos-presidente-bce-2/</guid>
       <category>Economia</category>
       <category>Mondo</category>
-    </item>
-    <item>
-      <title>Per i Mondiali del 2030 saranno qualificate di diritto anche Argentina, Paraguay e Uruguay</title>
-      <link>https://www.ilpost.it/2026/12/16/fifa-mondiali-calcio-2030-qualificate-argentina-paraguay-uruguay/</link>
-      <pubDate>Wed, 16 Dec 2026 22:44:21 +0000</pubDate>
-      <description>&lt;div&gt;&lt;img src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/16/680x453/1797460551-Argentina.jpg" style="width:100%" class="webfeedsFeaturedVisual"&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">https://www.ilpost.it/2026/12/16/fifa-mondiali-calcio-2030-qualificate-argentina-paraguay-uruguay/</guid>
-      <category>Bits</category>
-      <category>Sport</category>
     </item>
   </channel>
 </rss>
