@@ -7,6 +7,14 @@
     <language>it-IT</language>
     <ns0:link href="https://michilillo.github.io/ilpost-filtered/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Lo scandalo di Anthropic sulla gestione dei dati degli utenti</title>
+      <link>https://www.ilpost.it/2027/01/02/anthropic-claude-dati-utenti-umber-finch-sift/</link>
+      <pubDate>Sat, 02 Jan 2027 12:08:47 +0000</pubDate>
+      <description>&lt;div&gt;&lt;img src="https://static-prod.cdnilpost.com/wp-content/uploads/2027/01/02/680x453/1798883626-AP26323663235044.jpg" style="width:100%" class="webfeedsFeaturedVisual"&gt;&lt;/div&gt;Negli ultimi giorni sono stati scoperti vari sistemi con cui gli utenti erano tracciati senza permesso: secondo l'azienda per errore</description>
+      <guid isPermaLink="false">https://www.ilpost.it/2027/01/02/anthropic-claude-dati-utenti-umber-finch-sift/</guid>
+      <category>Tecnologia</category>
+    </item>
+    <item>
       <title>Uno dei capi dell’intelligence italiana è bloccato nell’oceano Indiano a causa della guerra</title>
       <link>https://www.ilpost.it/2027/01/02/direttore-cybersicurezza-italiana-bloccato-guerra/</link>
       <pubDate>Sat, 02 Jan 2027 12:00:18 +0000</pubDate>
@@ -576,14 +584,6 @@
       <description>&lt;div&gt;&lt;img src="https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/30/680x451/1798644701-OTTO.jpg" style="width:100%" class="webfeedsFeaturedVisual"&gt;&lt;/div&gt;Durava un po' meno, aveva più inquadrature e includeva Claudia Cardinale: è stato proiettato a Rimini martedì</description>
       <guid isPermaLink="false">https://www.ilpost.it/2026/12/30/finale-alternativo-otto-e-mezzo/</guid>
       <category>Cultura</category>
-    </item>
-    <item>
-      <title>La Costa Blanca è piena di ciclisti</title>
-      <link>https://www.ilpost.it/2026/12/30/costa-blanca-ciclisti-problema/</link>
-      <pubDate>Wed, 30 Dec 2026 16:03:39 +0000</pubDate>
-      <description>&lt;div&gt;&lt;img src="https://www.ilpost.it/wp-content/uploads/2026/12/30/680x453/1798638550-GettyImages-2193096024.jpg" style="width:100%" class="webfeedsFeaturedVisual"&gt;&lt;/div&gt;È un’area della Spagna perfetta per allenarsi in inverno: c’è chi se ne lamenta e perfino chi ha messo puntine sulla strada</description>
-      <guid isPermaLink="false">https://www.ilpost.it/2026/12/30/costa-blanca-ciclisti-problema/</guid>
-      <category>Sport</category>
     </item>
   </channel>
 </rss>
